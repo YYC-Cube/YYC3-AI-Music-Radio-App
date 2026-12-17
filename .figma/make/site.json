@@ -1,0 +1,10 @@
+{
+  "description": "AI-powered personal music radio with a virtual cat DJ that chats, recommends songs based on taste and weather, and offers TTS voice broadcasts.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
