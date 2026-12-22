@@ -1,5 +1,5 @@
 {
-  "name": "@figma/my-make-file",
+  "name": "yyc3-ai-music-radio-app",
   "private": true,
   "version": "0.0.1",
   "type": "module",
@@ -7,7 +7,8 @@
     "build": "vite build --config vite.figma.config.ts",
     "dev": "vite --config vite.figma.config.ts",
     "preview": "vite preview --config vite.figma.config.ts",
-    "format": "oxfmt"
+    "format": "oxfmt",
+    "test": "vitest run"
   },
   "dependencies": {
     "@emotion/react": "11.14.0",
@@ -77,7 +78,8 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "oxfmt": "^0.2.0",
-    "typescript": "^5.7.0"
+    "typescript": "^5.7.0",
+    "vitest": "5.0.3"
   },
   "peerDependencies": {
     "react": "18.3.1",
@@ -93,7 +95,21 @@
   },
   "pnpm": {
     "overrides": {
-      "vite": "8.4.4"
+      "vite": "8.4.4",
+      "@babel/core": ">=7.29.6",
+      "baseline-browser-mapping": ">=2.11.0",
+      "browserslist": ">=4.28.7",
+      "lodash": ">=4.18.0",
+      "nanoid": ">=3.3.18",
+      "picomatch": ">=4.0.4",
+      "postcss": ">=8.5.23",
+      "react-router": ">=7.18.5",
+      "rollup": ">=4.59.0",
+      "semver@>=6.0.0 <6.3.2": ">=6.3.2",
+      "source-map-js": ">=1.2.2",
+      "tar": ">=8.0.2",
+      "yaml": ">=1.10.3"
     }
-  }
+  },
+  "packageManager": "pnpm@10.27.0"
 }
