@@ -22,6 +22,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-91%25-brightgreen)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 浏览器端「AI 音乐电台」原型：与 AI DJ 对话点歌、心情电台、音乐库管理与播放器，中文界面。基于 React 18 + react-router 7 + Vite 6 + Tailwind CSS 4，纯本地运行（AI 回复为本地模拟，不调用外部服务）。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
