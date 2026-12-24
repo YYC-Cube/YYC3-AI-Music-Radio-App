@@ -1,10 +1,15 @@
 {
-  "description": "AI-powered personal music radio with a virtual cat DJ that chats, recommends songs based on taste and weather, and offers TTS voice broadcasts.",
+  "description": "AI 驱动的个性化音乐电台与虚拟 DJ 互动体验。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "YYC³ AI 音乐电台",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
