@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.1",
   "type": "module",
+  "keywords": ["yyc3-ai-music-radio-app", "ai", "ai-family", "coverage-gated", "music", "music-app", "player", "radio", "streaming", "typescript", "yanyucloudcube", "yyc3"],
   "scripts": {
     "build": "vite build --config vite.figma.config.ts",
     "dev": "vite --config vite.figma.config.ts",
